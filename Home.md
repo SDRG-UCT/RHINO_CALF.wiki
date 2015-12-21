@@ -24,7 +24,7 @@ Each calf covers aspect of functionality for the board. The directory structure 
 ### Programming Calf
 * Compiling code for the ARM CPU
 * Programming the FPGA using the ARM CPU
-See the [Programming Calf page](https://github.com/SDRG-UCT/RHINO_CALF/wiki/Programming_Calf) for more details.
+See the [Programming Calf page](https://github.com/SDRG-UCT/RHINO_CALF/wiki/Programming-Calf) for more details.
 
 ### GPMC-IO Calf
 * Communicating from the ARM CPU to the FPGA using the General Purpose Memory Controller (GPMC) bus
