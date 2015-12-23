@@ -1,7 +1,7 @@
 # RHINO CALF
-Welcome to the RHINO CALF wiki! This repository is a set of basic tutorials/building blocks for using the RHINO platform and its features. The contents of this Wiki are largely a replication of the README.md files found within the repository itself.
+Set of basic tutorials/building blocks for using the RHINO platform and its features.
 
-## Contributors
+##Contributors
 This repository contains contributions from the following:
 
 1) [Gordon Inggs](mailto:gordon.e.inggs@ieee.org)
@@ -12,23 +12,36 @@ This repository contains contributions from the following:
 
 4) [Lekhobola Tsoeunyane](mailto:lekhobola@gmail.com)
 
+5) [Alan Langman](mailto:alan.langman@gmail.com)
+
+6) [Simon Scott](mailto:sscott.za@gmail.com)
+
 ## Requirements
-The following is required to use these resources:
+The following is required to use these tutorials:
+
 * RHINO board running BORPH Linux. See [SDRG BORPH fork](https://github.com/SDRG-UCT/borph_rhino)
 * Host System with Ethernet link to RHINO board's ARM CPU ethernet interface (100 Mbps). Linux recommended.
-* Host System with Xilinx ISE 14.7 installed. Download it [here](http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools.html). You will also need a license for programming the RHINO's Xilinx Spartan 6 XC6SLX150T FPGA. 
+* Host System with Xilinx ISE 14.7 installed. Download it [here](http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools.html). You will also need a license for programming the RHINO's Xilinx Spartan 6 XC6SLX150T FPGA.
+
+## Setup
+* It is assumed that Xilinx ISE is set up, if not please apply them: `source $XILINX/../settings64.sh`
+* Please add the bin directory in the repository to your PATH, i.e. `export PATH=$PATH:[Absolute path to RHINO CALF repository]/bin`
 
 ## Crash of Calves
 Each calf covers aspect of functionality for the board. The directory structure of this repository mirrors the calves below. Each calf contains a README.md file which mirrors the corresponding page on the repository wiki.
 
 ### Programming Calf
+This calf covers:
 * Compiling code for the ARM CPU
 * Programming the FPGA using the ARM CPU
-See the [Programming Calf page](https://github.com/SDRG-UCT/RHINO_CALF/wiki/Programming-Calf) for more details.
+
+See the [Programming Calf README](./programming/README.md) for more details.
 
 ### GPMC-IO Calf
 * Communicating from the ARM CPU to the FPGA using the General Purpose Memory Controller (GPMC) bus
 * Communicating from the FPGA to the ARM CPU using the GPMC bus.
+
+See the [GPMC-IO Calf README](./gpmc-io/README.md) for more details.
 
 ### Ethernet-IO Calf
 * Communicating from the FPGA to the host system using the 1Gbps Ethernet Interface
